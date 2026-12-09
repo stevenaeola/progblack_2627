@@ -4,6 +4,6 @@ window.addEventListener('click', async function(event){
   let musicals = JSON.parse(body)
   for (let musical of musicals){
     document.getElementById('musicals_list').innerHTML+=
-      "<li>" + musical + "</li>\n"
+      `<li> ${musical}</li>\n`
   }
 });
