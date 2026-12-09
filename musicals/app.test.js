@@ -1,10 +1,10 @@
 const request = require('supertest');
 const app = require('./app');
 
-describe('Test the things service', () => {
-    test('GET /thing/list succeeds', () => {
+describe('Test the musicals service', () => {
+    test('GET /musicals/list succeeds', () => {
         return request(app)
-	    .get('/thing/list')
+	    .get('/musicals/list')
 	    .expect(200);
     });
 
