@@ -8,40 +8,40 @@ describe('Test the musicals service', () => {
 	    .expect(200);
     });
 
-    test('GET /thing/list returns JSON', () => {
+    test('GET /musicals/list returns JSON', () => {
         return request(app)
-	    .get('/thing/list')
+	    .get('/musicals/list')
 	    .expect('Content-type', /json/);
     });
 
-    test('GET /thing/list includes red hair', () => {
+    test('GET /musicals/list includes Hamilton', () => {
         return request(app)
-	    .get('/thing/list')
-	    .expect(/red hair/);
+	    .get('/musicals/list')
+	    .expect(/Hamilton/);
     });
 
-    test('GET /thing/1 succeeds', () => {
+    test('GET /musicals/1 succeeds', () => {
         return request(app)
-	    .get('/thing/1')
+	    .get('/musicals/1')
 	    .expect(200);
     });
 
-    test('GET /thing/1 returns JSON', () => {
+    test('GET /musicals/1 returns JSON', () => {
         return request(app)
-	    .get('/thing/1')
+	    .get('/musicals/1')
 	    .expect('Content-type', /json/);
     });
 
-    test('GET /thing/1 includes 40', () => {
+    test('GET /musicals/1 includes Hamilton', () => {
         return request(app)
-	    .get('/thing/1')
-	    .expect(/40/);
+	    .get('/musicals/1')
+	    .expect(/Hamilton/);
     });
 
-    test('POST /thing/add succeeds', () => {
-        const params = {'newthing': 'TechUp'};
+    test('POST /musicals/new succeeds', () => {
+        const params = {'title': 'Testing times at the opera house', length:'70000000'};
         return request(app)
-        .post('/thing/add')
+        .post('/musicals/new')
         .send(params)
 	    .expect(200);
     });

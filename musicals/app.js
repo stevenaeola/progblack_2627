@@ -35,7 +35,7 @@ app.get("/musicals/search", function(req,resp){
   resp.send(titles)
 })
 
-app.get("/musical/:id", function(req,resp){
+app.get("/musicals/:id", function(req,resp){
   let id = req.params.id
   resp.send(musicals[id])
 })
